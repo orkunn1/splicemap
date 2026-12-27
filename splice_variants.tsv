@@ -1,0 +1,11 @@
+locus	pos	ref	alt	site_type	canonical_idx
+CFTR_EX10_D	28	G	A	donor	24
+CFTR_EX10_D	32	T	A	donor	24
+CFTR_EX10_D	14	G	C	donor	24
+DMD_EX44_D	29	T	G	donor	24
+DMD_EX44_D	27	G	A	donor	24
+LMNA_EX11_D	15	C	T	donor	24
+BRCA1_EX19_A	35	G	A	acceptor	15
+BRCA1_EX19_A	22	C	A	acceptor	15
+SMN1_EX7_A	34	A	G	acceptor	15
+SMN1_EX7_A	23	T	C	acceptor	15
